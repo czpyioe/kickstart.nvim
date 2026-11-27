@@ -550,6 +550,10 @@ do
     --   },
     -- },
     -- pickers = {}
+    defaults = {
+      -- Ignore Rust build output (target/) in all pickers
+      file_ignore_patterns = { '^target/', '/target/' },
+    },
     extensions = {
       ['ui-select'] = { require('telescope.themes').get_dropdown() },
     },
